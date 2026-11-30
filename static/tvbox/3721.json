@@ -1,5 +1,5 @@
 {
-  "spider":"https://wanjune2024.github.io/static/tvbox/jar/f261126.jpg;md5;da4bc13399ce6343619deb2e9dd16fc0",
+  "spider":"https://wanjune2024.github.io/static/tvbox/jar/f261129.jpg;md5;fa149671d3bfb3a718b98c77f47cef45",
   "lives":[{"name":"live","type":0,"playerType":1,"ua":"okhttp/3.15","url":"https://wanjune2024.github.io/static/tvbox/xpath/hd/live.txt"}],
   "sites":[
     {"key":"csp_DouDou","name":"🔍豆瓣","type":3,"api":"csp_DouDouGuard","searchable":0,"quickSearch":0,"filterable":1},
